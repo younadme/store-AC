@@ -1,0 +1,1 @@
+{"name":"pubg-shop-backend","version":"1.0.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=22.12"},"dependencies":{"express":"^5.3.0","multer":"^2.5.0"}}
