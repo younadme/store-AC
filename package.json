@@ -1,0 +1,10 @@
+{
+  "name": "pubg-shop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm install --prefix backend && npm install --prefix frontend && npm run build",
+    "build": "npm run build --prefix frontend",
+    "start": "node backend/server.js"
+  }
+}
